@@ -1,0 +1,6 @@
+{
+  "name": "문학장소 아틀라스",
+  "description": "『마담 보바리』 지식그래프를 바탕으로 문학 속 장소의 실제 관광지 연계 가능성과 서사 중심성을 검색·추천하는 문학관광 탐색 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

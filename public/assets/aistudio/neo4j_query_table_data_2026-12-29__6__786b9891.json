@@ -1,0 +1,602 @@
+[
+  {
+    "시작노드": "PER001",
+    "관계유형": "INTERACTS_WITH",
+    "도착노드": "PER002",
+    "관계ID": "REL035"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "INTERACTS_WITH",
+    "도착노드": "PER003",
+    "관계ID": "REL039"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "INTERACTS_WITH",
+    "도착노드": "PER003",
+    "관계ID": "REL040"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "INTERACTS_WITH",
+    "도착노드": "PER003",
+    "관계ID": "REL041"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "INTERACTS_WITH",
+    "도착노드": "PER004",
+    "관계ID": "REL036"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "INTERACTS_WITH",
+    "도착노드": "PER004",
+    "관계ID": "REL037"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "INTERACTS_WITH",
+    "도착노드": "PER004",
+    "관계ID": "REL038"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "INTERACTS_WITH",
+    "도착노드": "PER004",
+    "관계ID": "REL042"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD001",
+    "관계ID": "REL102"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD002",
+    "관계ID": "REL103"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD003",
+    "관계ID": "REL105"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD004",
+    "관계ID": "REL107"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD005",
+    "관계ID": "REL109"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD006",
+    "관계ID": "REL111"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD007",
+    "관계ID": "REL113"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD008",
+    "관계ID": "REL115"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD009",
+    "관계ID": "REL117"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD010",
+    "관계ID": "REL119"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD011",
+    "관계ID": "REL121"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD012",
+    "관계ID": "REL124"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD013",
+    "관계ID": "REL127"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT001",
+    "관계ID": "REL003"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT003",
+    "관계ID": "REL004"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT004",
+    "관계ID": "REL006"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT005",
+    "관계ID": "REL008"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT007",
+    "관계ID": "REL010"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT008",
+    "관계ID": "REL012"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT009",
+    "관계ID": "REL014"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT010",
+    "관계ID": "REL016"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT011",
+    "관계ID": "REL018"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT012",
+    "관계ID": "REL020"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT013",
+    "관계ID": "REL022"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT014",
+    "관계ID": "REL025"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT015",
+    "관계ID": "REL027"
+  },
+  {
+    "시작노드": "PER001",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT016",
+    "관계ID": "REL029"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT001",
+    "관계ID": "REL001"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT003",
+    "관계ID": "REL005"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT004",
+    "관계ID": "REL007"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT005",
+    "관계ID": "REL009"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT014",
+    "관계ID": "REL026"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT016",
+    "관계ID": "REL030"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT017",
+    "관계ID": "REL031"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "INTERACTS_WITH",
+    "도착노드": "PER001",
+    "관계ID": "REL034"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "INTERACTS_WITH",
+    "도착노드": "PER011",
+    "관계ID": "REL033"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD001",
+    "관계ID": "REL100"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD002",
+    "관계ID": "REL104"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD003",
+    "관계ID": "REL106"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD004",
+    "관계ID": "REL108"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD012",
+    "관계ID": "REL125"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD013",
+    "관계ID": "REL128"
+  },
+  {
+    "시작노드": "PER002",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD014",
+    "관계ID": "REL130"
+  },
+  {
+    "시작노드": "PER003",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT011",
+    "관계ID": "REL019"
+  },
+  {
+    "시작노드": "PER003",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT012",
+    "관계ID": "REL021"
+  },
+  {
+    "시작노드": "PER003",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT013",
+    "관계ID": "REL023"
+  },
+  {
+    "시작노드": "PER003",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD009",
+    "관계ID": "REL118"
+  },
+  {
+    "시작노드": "PER003",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD010",
+    "관계ID": "REL120"
+  },
+  {
+    "시작노드": "PER003",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD011",
+    "관계ID": "REL122"
+  },
+  {
+    "시작노드": "PER004",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT007",
+    "관계ID": "REL011"
+  },
+  {
+    "시작노드": "PER004",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT008",
+    "관계ID": "REL013"
+  },
+  {
+    "시작노드": "PER004",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT009",
+    "관계ID": "REL015"
+  },
+  {
+    "시작노드": "PER004",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT010",
+    "관계ID": "REL017"
+  },
+  {
+    "시작노드": "PER004",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT015",
+    "관계ID": "REL028"
+  },
+  {
+    "시작노드": "PER004",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD005",
+    "관계ID": "REL110"
+  },
+  {
+    "시작노드": "PER004",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD006",
+    "관계ID": "REL112"
+  },
+  {
+    "시작노드": "PER004",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD007",
+    "관계ID": "REL114"
+  },
+  {
+    "시작노드": "PER004",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD008",
+    "관계ID": "REL116"
+  },
+  {
+    "시작노드": "PER004",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD013",
+    "관계ID": "REL129"
+  },
+  {
+    "시작노드": "PER006",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT013",
+    "관계ID": "REL024"
+  },
+  {
+    "시작노드": "PER006",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD011",
+    "관계ID": "REL123"
+  },
+  {
+    "시작노드": "PER006",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD012",
+    "관계ID": "REL126"
+  },
+  {
+    "시작노드": "PER009",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT017",
+    "관계ID": "REL032"
+  },
+  {
+    "시작노드": "PER009",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD014",
+    "관계ID": "REL131"
+  },
+  {
+    "시작노드": "PER011",
+    "관계유형": "PARTICIPATES_IN",
+    "도착노드": "EVT001",
+    "관계ID": "REL002"
+  },
+  {
+    "시작노드": "PER011",
+    "관계유형": "PARTICIPANT_MENTIONED_IN",
+    "도착노드": "EVD001",
+    "관계ID": "REL101"
+  },
+  {
+    "시작노드": "PLC001",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD001",
+    "관계ID": "REL076"
+  },
+  {
+    "시작노드": "PLC002",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD001",
+    "관계ID": "REL077"
+  },
+  {
+    "시작노드": "PLC002",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD003",
+    "관계ID": "REL079"
+  },
+  {
+    "시작노드": "PLC003",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD002",
+    "관계ID": "REL078"
+  },
+  {
+    "시작노드": "PLC004",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD003",
+    "관계ID": "REL080"
+  },
+  {
+    "시작노드": "PLC004",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD004",
+    "관계ID": "REL082"
+  },
+  {
+    "시작노드": "PLC004",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD005",
+    "관계ID": "REL085"
+  },
+  {
+    "시작노드": "PLC004",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD006",
+    "관계ID": "REL086"
+  },
+  {
+    "시작노드": "PLC004",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD007",
+    "관계ID": "REL087"
+  },
+  {
+    "시작노드": "PLC004",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD012",
+    "관계ID": "REL096"
+  },
+  {
+    "시작노드": "PLC005",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD003",
+    "관계ID": "REL081"
+  },
+  {
+    "시작노드": "PLC005",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD004",
+    "관계ID": "REL083"
+  },
+  {
+    "시작노드": "PLC005",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD009",
+    "관계ID": "REL090"
+  },
+  {
+    "시작노드": "PLC005",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD010",
+    "관계ID": "REL091"
+  },
+  {
+    "시작노드": "PLC005",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD011",
+    "관계ID": "REL093"
+  },
+  {
+    "시작노드": "PLC006",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD007",
+    "관계ID": "REL088"
+  },
+  {
+    "시작노드": "PLC006",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD008",
+    "관계ID": "REL089"
+  },
+  {
+    "시작노드": "PLC006",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD013",
+    "관계ID": "REL098"
+  },
+  {
+    "시작노드": "PLC007",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD004",
+    "관계ID": "REL084"
+  },
+  {
+    "시작노드": "PLC007",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD011",
+    "관계ID": "REL094"
+  },
+  {
+    "시작노드": "PLC008",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD010",
+    "관계ID": "REL092"
+  },
+  {
+    "시작노드": "PLC009",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD011",
+    "관계ID": "REL095"
+  },
+  {
+    "시작노드": "PLC010",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD012",
+    "관계ID": "REL097"
+  },
+  {
+    "시작노드": "PLC010",
+    "관계유형": "MENTIONED_IN",
+    "도착노드": "EVD013",
+    "관계ID": "REL099"
+  },
+  {
+    "시작노드": "EVT001",
+    "관계유형": "OCCURS_AT",
+    "도착노드": "PLC001",
+    "관계ID": "REL043"
+  },
+  {
+    "시작노드": "EVT001",
+    "관계유형": "PRECEDES",
+    "도착노드": "EVT002",
+    "관계ID": "REL060"
+  }
+]
